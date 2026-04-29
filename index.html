@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trivia POO - Desafío Orientado a Objetos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧠 Trivia <span class="highlight">POO</span></h1>
+      <div class="stats">
+        <div>Jugador: <span id="player-name">Anónimo</span></div>
+        <div>Puntos: <span id="score">0</span></div>
+        <div>Pregunta: <span id="question-number">1</span>/8</div>
+      </div>
+    </header>
+
+    <main id="game-screen" style="display: none;">
+      <div class="question-container">
+        <h2 id="question-text">Cargando pregunta...</h2>
+        
+        <!-- Barra de Temporizador -->
+        <div class="timer-container">
+          <div id="timer-bar"></div>
+        </div>
+        
+        <div class="options" id="options-container">
+          <!-- Opciones generadas por JavaScript -->
+        </div>
+      </div>
+
+      <div class="feedback" id="feedback"></div>
+    </main>
+
+    <div id="start-screen" class="screen active">
+      <h2>¡Bienvenido al Desafío POO!</h2>
+      <p>Demuestra tus conocimientos de Programación Orientada a Objetos</p>
+      <input type="text" id="name-input" placeholder="Ingresa tu nombre" maxlength="20">
+      <button onclick="startGame()" class="btn-primary">¡Empezar Trivia!</button>
+    </div>
+
+    <div id="end-screen" class="screen">
+      <h2>¡Trivia Finalizada!</h2>
+      <div class="final-score">
+        <p>Puntuación Final</p>
+        <h1 id="final-score">0</h1>
+      </div>
+      <button onclick="restartGame()" class="btn-primary">Jugar de Nuevo</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
